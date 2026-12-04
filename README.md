@@ -1,5 +1,7 @@
 # Avo — World Clock
 
+**Developer:** Lilnyx (Pamuda Yehansith)
+
 A lightweight, neon-pink anime glass-themed Windows World Clock & floating Top Mini-Bar built with Python, Tkinter, CustomTkinter, Pillow, and PyInstaller.
 
 ## Features
